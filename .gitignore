@@ -1,0 +1,11 @@
+bin/
+obj/
+release-files/
+*.csproj
+*.cs
+*.dll
+N-RPitems-v1.0.0.zip
+N-RPitems-v1.0.1.zip
+N-RPitems-v1.1.0.zip
+N-RPitems-v1.1.1.zip
+N-RPitems-v1.2.0.zip

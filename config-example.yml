@@ -1,0 +1,10 @@
+is_enabled: true
+debug: false
+tazer_duration: 10
+tazer_reload_seconds: 7
+defibrillator_use_seconds: 5
+defibrillator_range: 3
+defibrillator_health: 40
+bandage_range: 3
+bandage_heal_amount: 35
+bandage_heal_duration: 5

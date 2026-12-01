@@ -1,0 +1,9 @@
+N-RPITEMS INSTALL
+
+1. Extract N-RPitems-v1.0.0.zip.
+2. Put N-RPitems.dll in %AppData%\EXILED\Plugins.
+3. Restart the SCP:SL server.
+4. After the first start, edit the generated EXILED config if needed.
+
+Remote Admin command:
+rpitems give <player id> <tazer|defib|bandage>
