@@ -1,6 +1,6 @@
 # N-RPitems
 
-N-RPitems adds three simple roleplay items to an EXILED SCP: Secret Laboratory server: a non-lethal Tazer, a Defibrillator, and a Bandage.
+N-RPitems adds simple roleplay items to an EXILED SCP: Secret Laboratory server.
 
 ## Features
 
@@ -34,12 +34,38 @@ The Bandage also uses the medkit model. Use it near an injured living player to 
 
 Each item displays a short identification hint when equipped.
 
+### Chaos Hacking Tool
+
+The Chaos Hacking Tool uses a Chaos keycard with no door permissions of its own. Use it on a closed door to open it, an open door to close it, or a locked locker chamber to open the container.
+
+- Three successful hacks per tool by default
+- Tool is destroyed after its final successful hack
+- Keep it equipped while hacking
+- Moving during the countdown cancels the hack without using a charge
+
+### Smoke Grenade
+
+The Smoke Grenade uses the flashbang model. Its detonation is replaced by a visual SCP-244-style smoke cloud.
+
+- No flash effect
+- No smoke damage or slowdown
+- Lasts two minutes by default
+- Give it with `rpitems give <player id> smoke`
+
+### Shank
+
+The Shank uses the SCP-1509 model.
+
+- Five melee damage by default
+- Damage is limited by the plugin
+- No shield or AHP gain while held
+
 ## Remote Admin command
 
 Give an item with:
 
 ```text
-rpitems give <player id> <tazer|defib|bandage>
+rpitems give <player id> <tazer|defib|bandage|hackcard|shank|smoke>
 ```
 
 Examples:
@@ -48,6 +74,9 @@ Examples:
 rpitems give 3 tazer
 rpitems give 3 defib
 rpitems give 3 bandage
+rpitems give 3 hackcard
+rpitems give 3 shank
+rpitems give 3 smoke
 ```
 
 ## Installation
@@ -55,7 +84,7 @@ rpitems give 3 bandage
 1. Install EXILED on the server.
 2. Put `N-RPitems.dll` in `%AppData%\EXILED\Plugins`.
 3. Restart the server.
-4. Edit the generated EXILED configuration after the first start if desired.
+4. Edit the generated EXILED configuration after the first start if desired. `config-example.yml` shows the available settings.
 
 ## Configuration
 
@@ -69,6 +98,11 @@ defibrillator_health: 40
 bandage_range: 3
 bandage_heal_amount: 35
 bandage_heal_duration: 5
+hacking_duration: 10
+hacking_tool_uses: 3
+hacking_move_cancel_distance: 0.25
+smoke_duration: 120
+shank_damage: 5
 ```
 
 ## License

@@ -8,3 +8,8 @@ defibrillator_health: 40
 bandage_range: 3
 bandage_heal_amount: 35
 bandage_heal_duration: 5
+hacking_duration: 10
+hacking_tool_uses: 3
+hacking_move_cancel_distance: 0.25
+smoke_duration: 120
+shank_damage: 5
