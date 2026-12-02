@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.2
+## 1.2.2
 
 - Smoke clouds now last two minutes by default.
 
