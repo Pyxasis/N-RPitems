@@ -95,6 +95,17 @@ rpitems give 3 nvg
 3. Restart the server.
 4. Edit the generated EXILED configuration after the first start if desired. `config-example.yml` shows the available settings.
 
+### Thaumiel Map Editor for NVG
+
+The Night Vision Goggles need [Thaumiel Map Editor](https://github.com/Thaumiel-Team/ThaumielMapEditor/releases/latest) for their wearer-only light.
+
+1. Download the latest TME release.
+2. Put `ThaumielMapEditor.dll` in `%AppData%\SCP Secret Laboratory\LabAPI\plugins\global`.
+3. Extract `Toolgun-Dependencies.zip` from the same release and copy its `plugins\global` and `dependencies\global` files to the matching LabAPI folders.
+4. Restart the server.
+
+The ToolGun DLL itself is optional for N-RPitems, but useful if you want to edit maps with TME.
+
 ## Configuration
 
 ```yaml
