@@ -52,6 +52,14 @@ The Smoke Grenade uses the flashbang model. Its detonation is replaced by a visu
 - Lasts two minutes by default
 - Give it with `rpitems give <player id> smoke`
 
+### Night Vision Goggles
+
+The Night Vision Goggles use the SCP-1344 model. Use them to put them on and create a green client-side light that only the wearer sees. Use them again, or drop them, to remove the light.
+
+- No SCP-1344 effects
+- Requires Thaumiel Map Editor on the server
+- The client-side light is parented to the wearer when it spawns
+
 ### Shank
 
 The Shank uses the SCP-1509 model.
@@ -77,6 +85,7 @@ rpitems give 3 bandage
 rpitems give 3 hackcard
 rpitems give 3 shank
 rpitems give 3 smoke
+rpitems give 3 nvg
 ```
 
 ## Installation
